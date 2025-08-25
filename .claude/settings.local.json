@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run:*)",
+      "Bash(winget install:*)",
+      "Bash(choco install:*)",
+      "Bash(where php)",
+      "Bash(powershell:*)",
+      "WebFetch(domain:windows.php.net)",
+      "Bash(copy:*)",
+      "Bash(cp:*)",
+      "Bash(where node)",
+      "Bash(where npm)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" \"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\composer.phar\" install)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" \"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\composer.phar\" install --disable-tls)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" \"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\composer.phar\" config disable-tls true)",
+      "Bash(npm install)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" artisan serve)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" \"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\composer.phar\" create-project laravel/laravel . --prefer-dist)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" artisan serve --port=8000)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" \"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\composer.phar\" dump-autoload)",
+      "Bash(\"C:\\Sistemas\\RefactorX\\Guadalajara\\RecodePHP\\Estacionamientos\\php\\php.exe\" -S localhost:8000 -t .)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

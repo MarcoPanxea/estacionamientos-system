@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.*
+
+# Build files
+dist/
+build/
+
+# Cache and logs
+*.log
+.cache/
+storage/logs/
+bootstrap/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# PHP files
+php.zip
+composer.phar
+php/
+
+# Temporary files
+*.tmp
+*.temp
